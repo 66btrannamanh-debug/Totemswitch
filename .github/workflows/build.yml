@@ -11,7 +11,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 25
-      - run: unzip -q totemswitch-mod.zip
+      - run: for z in *.zip; do unzip -q -o "$z"; done
       - run: |
           cd pvpplus
           chmod +x gradlew
